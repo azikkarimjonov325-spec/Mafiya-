@@ -1,0 +1,6 @@
+{
+  "name": "Velvet Table — UNO & Mafia Multiplayer",
+  "description": "Mobile-first multiplayer card studio featuring 4–20 player UNO with stacking and Mafia with automated moderator, PeerJS rooms, and smart bots.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
